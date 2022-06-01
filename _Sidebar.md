@@ -1,1 +1,2 @@
-* Single Table Strategy
+- Single Table Strategy
+    - Single Table Strategy
