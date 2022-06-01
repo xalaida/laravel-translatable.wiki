@@ -6,7 +6,7 @@ Translations of custom (non-fallback) locales are stored in the single global `t
 
 ##### Usage
 
-Add the `Nevadskiy\Translatable\Strategies\SingleTable\HasTranslations` trait to your model and specify `$translatable` attributes.
+Add the `Nevadskiy\Translatable\Strategies\SingleTableExtended\HasTranslations` trait to your model and specify `translatable` attributes.
 
 Publish the strategy migration using the command:
 
@@ -50,3 +50,25 @@ php artisan migrate
 
 Note that you cannot create translatable model by setting translations only for custom locale since the model requires the fallback translations to be saved in the original table.
 To avoid that you can mark translatable fields as nullable in the database migration or force a model creation in fallback locale.
+
+
+#### Extra table extended strategy
+
+---image that shows database structure---
+
+...
+
+...
+...
+...
+
+### Fallback translations
+
+...
+
+### Fallback translations
+
+...
+
+### Storing translations
+
