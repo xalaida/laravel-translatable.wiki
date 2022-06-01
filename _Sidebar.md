@@ -1,3 +1,3 @@
 Documentation 
-- [Single Table Strategy](./Home.md)
-    - [Single Table Strategy](./Home.md)
+- [Single Table Strategy](./Introduction.md)
+    - [Single Table Strategy](./Introduction.md)
