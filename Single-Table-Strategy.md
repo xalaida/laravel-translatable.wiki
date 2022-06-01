@@ -5,7 +5,7 @@ With this strategy fallback translations are stored in the original model's tabl
 
 Translations of non-fallback locales are stored in the single global `translations` table that holds translation for every model that uses [Single Table](#single-table-strategy) strategy.
 
----image that shows database structure---
+![Database structure](./img/single-table-strategy-example.png)
 
 ##### Usage
 
