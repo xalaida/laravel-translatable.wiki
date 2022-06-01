@@ -1,0 +1,1 @@
+* Single Table Strategy
