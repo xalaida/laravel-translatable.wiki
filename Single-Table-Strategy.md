@@ -1,15 +1,12 @@
+With this strategy all translatable attributes for all models are stored in the single `translations` table.
 
-#### Single table strategy
-
-With this strategy fallback translations are stored in the original model's table as usual.
-
-Translations of non-fallback locales are stored in the single global `translations` table that holds translation for every model that uses [Single Table](#single-table-strategy) strategy.
+See an example of the database structure:
 
 ![Database structure](./img/single-table-strategy-example.png)
 
-##### Usage
+## Usage
 
-Add the `Nevadskiy\Translatable\Strategies\SingleTable\HasTranslations` trait to your model and specify `$translatable` attributes.
+Add the `Nevadskiy\Translatable\Strategies\SingleTable\HasTranslations` trait to your model and specify `translatable` attributes.
 
 Publish the strategy migration using the command:
 
@@ -48,8 +45,3 @@ php artisan migrate
 ##### Route model binding
 
 ...
-
-##### Restrictions
-
-Note that you cannot create translatable model by setting translations only for custom locale since the model requires the fallback translations to be saved in the original table.
-To avoid that you can mark translatable fields as nullable in the database migration or force a model creation in fallback locale.
