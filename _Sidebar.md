@@ -1,2 +1,2 @@
-- Single Table Strategy
-    - Single Table Strategy
+- [Single Table Strategy](./Home.md)
+    - [Single Table Strategy](./Home.md)
