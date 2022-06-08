@@ -26,6 +26,7 @@ echo $book->title; // П'ятдесят верстов
 
 - [ ] add possibility to specify `boolean` argument in `whereTranslatable` scope (cover with test)
 - [ ] add `has` method
+- [ ] add tests for reverse relation for extra table strategy
 - [ ] add possibility to delete translations
 - [ ] add reverse `translatable` relation to the ExtraTable strategy model
 - [ ] cover `Translations` class with tests
