@@ -24,18 +24,19 @@ echo $book->title; // П'ятдесят верстов
 
 ## 🔨 To Do
 
-- [ ] add possibility to specify `boolean` argument in `whereTranslatable` scope (cover with test)
+- [x] add possibility to specify `boolean` argument in `whereTranslatable` scope (cover with test)
+- [x] add reverse `translatable` relation to the ExtraTable strategy model
+- [x] add link to nova package
 - [ ] add recommendation for unique index for extra table strategy (foreign key + locale), probably add table builder console command
 - [ ] add possibility to define fallback locales array (localesForEagerLoading should call same array) that uses current and fallback by default and allows to use multiple locales to fallback ['uk', 'en']
 - [ ] add possibility to define fallback behaviour that allows to fallback nullable values (not only missing values that throws an error) (consider making it as default) (probably use only for extra table strategy)
 - [ ] add tests for reverse relation for extra table strategy
 - [ ] simplify tests for different strategies (just make sure that strategy correctly sets and gets raw attributes and delegates it to translator)
-- [ ] add possibility to delete translations
-- [ ] add reverse `translatable` relation to the ExtraTable strategy model
+- [ ] add possibility to delete/unset translations
 - [ ] cover `Translations` class with tests
 - [ ] add possibility to eager load model with translations for all locales (useful for alternate route generation)
 - [ ] add plugin for auto-translation (for example using google translator API).
-- [ ] add link to nova package
+- [ ] add links to other plugins (nova, google translator api, etc.)
 - [ ] `replicate` method should replicate model with all translations.
 - [ ] command to show missing translations
 - [ ] add doc to show how to add custom strategy or extend existing
