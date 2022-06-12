@@ -41,7 +41,7 @@ Schema::create('books', function (Blueprint $table) {
 });
 ```
 
-And the `book_translations` table will contain the `title` and `description` fields:
+And the `book_translations` table should contain the `title` and `description` fields:
 
 ```php
 Schema::create('book_translations', function (Blueprint $table) {
@@ -56,15 +56,61 @@ Schema::create('book_translations', function (Blueprint $table) {
 });
 ```
 
-That's all. The model is now prepared to work with translations.
+That's all. The model is now ready to work with translations.
 
 ##### Custom foreign key
 
-...
+By default, the foreign key is determined automatically by the model name.
+For example, if the model is named "Book", the strategy expects the foreign key to be "book_id".
+
+If you want to use another foreign key, you can do so by overriding the `getEntityTranslationForeignKey` method in the model as follows:
+
+```php
+<?php
+
+namespace App;
+
+use App\BookTranslation;
+use Illuminate\Database\Eloquent\Model;
+use Nevadskiy\Translatable\Strategies\ExtraTable\HasTranslations;
+
+class Book extends Model
+{
+    use HasTranslations;
+
+    public function getEntityTranslationForeignKey(): string
+    {
+        return 'entity_id';
+    }
+}
+```
 
 ##### Custom table name
 
-...
+The name of the table for translations is also determined from the model name. 
+For the `Book` model, the strategy expects the name `book_translations` for the table for translations.
+
+To use a custom table name, you must override the `getEntityTranslationTable` method in the model as follows:
+
+```php
+<?php
+
+namespace App;
+
+use App\BookTranslation;
+use Illuminate\Database\Eloquent\Model;
+use Nevadskiy\Translatable\Strategies\ExtraTable\HasTranslations;
+
+class Book extends Model
+{
+    use HasTranslations;
+
+    protected function getEntityTranslationTable(): string
+    {
+        return 'book_entity_translations';
+    }
+}
+```
 
 ##### Custom model
 
