@@ -63,6 +63,27 @@ In this case, when the translation is missing, a `null` value will be returned.
 
 Also, translations for fallback locales will not be eager loaded, only translations to the current locale will be loaded.
 
+To do it, you need using the `configureTranslator` hook:
+
+```php
+<?php
+
+namespace App;
+
+use Illuminate\Database\Eloquent\Model;
+use Nevadskiy\Translatable\Strategies\ExtraTable\HasTranslations;
+
+class Book extends Model
+{
+    use HasTranslations; 
+
+    public function configureTranslator(Translator $translator): void
+    {
+        $translator->disableFallback();
+    }
+}
+```
+
 ## Fallback method
 
 You can directly get the attribute translation to the fallback locale using the `getFallback` method:
