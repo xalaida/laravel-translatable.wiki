@@ -8,13 +8,7 @@ Also, the `Nevadskiy\Translatable\Events\TranslationMissing` event will be trigg
 
 ## Custom fallback behaviour
 
-You can use your behavior to fallback missing translations using the `getOr` method:
-
-```php
-$book->translator()->getOr('title', 'uk', function () {
-    return 'Переклад відсутній';
-})
-```
+You can use your behavior to fallback missing translations using the [getOr](./Reading.md#getor) method.
 
 ## Custom fallback locale
 
