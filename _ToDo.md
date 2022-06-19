@@ -1,5 +1,7 @@
 ## 🔨 To Do
 
+- [ ] add page for querying translatable models (eager loading, disable eager loading, scopes, etc)
+- [ ] add page for model binding using extra table strategy
 - [ ] full 100% test coverage
 - [ ] ci testing for different laravel versions
 - [ ] add table builder console command for extra table strategy

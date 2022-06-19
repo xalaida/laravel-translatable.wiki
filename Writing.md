@@ -8,7 +8,9 @@ $book->title = "П'ятдесят верстов";
 
 This method simply sets the translation of the attribute to the current locale of the application, but does not save it to the database.
 
-To save the values of translatable attributes in the database, you need to call the "save" method as you would with a normal model.
+To save the values of translatable attributes in the database, you need to call the `save` method as you would with a normal model.
+
+[//]: # (add info about laravel default `update`, `create` method and others work as normal)
 
 ```php
 app()->setLocale('uk');
@@ -47,7 +49,7 @@ use Nevadskiy\Translatable\TranslationSet;
 $book->title = new TranslationSet([
     'en' => "Fifty miles",
     'uk' => "П'ятдесят верстов",
-    'pl' => 'Pięćdziesiąt mil',
+    'pl' => "Pięćdziesiąt mil",
 ])
 ```
 
@@ -78,7 +80,7 @@ class BookSeeder extends Seeder
                 'title' => new TranslationSet([
                     'en' => "Fifty miles",
                     'uk' => "П'ятдесят верстов",
-                    'pl' => 'Pięćdziesiąt mil',
+                    'pl' => "Pięćdziesiąt mil",
                 ]),
                 'pages' => 15,
             ],
@@ -86,7 +88,7 @@ class BookSeeder extends Seeder
                 'title' => new TranslationSet([
                     'en' => "People's Malachi",
                     'uk' => "Народний Малахій",
-                    'pl' => 'Malachiasz Ludowy',
+                    'pl' => "Malachiasz Ludowy",
                 ]),
                 'pages' => 20,
             ],
