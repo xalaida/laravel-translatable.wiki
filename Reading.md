@@ -11,7 +11,7 @@ Otherwise, the [fallback](./Fallback.md) translation will be used.
 
 ## Translator instance
 
-When interacting with translatable model attributes, the model internally delegates all operations to the `Translator` instance.
+When interacting with translatable model attributes, the model internally delegates all operations to the `Translator` instance (just like Eloquent does with the `Builder` instance to build database queries).
 
 But you can interact with the `Translator` directly to gain more control over the translatable attributes.
 There are some methods you can use to read translations:
