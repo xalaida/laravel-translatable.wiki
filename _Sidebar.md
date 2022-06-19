@@ -1,6 +1,12 @@
-- [[Installation]]
-- [[Documentation]]
-- [Fallback](Home.md)
-  - [Test](Home.md#-features)
-
-= [Repo](https://github.com/nevadskiy/laravel-translatable)
+- [Installation](Installation.md)
+- [Making models translatable](Making-Models-Translatable.md)
+- [Strategies](Strategies.md)
+  - [Extra Table](Home.md#-features)
+  - [Extra Table Extended](Home.md#-features)
+  - [Single Table](Home.md#-features)
+  - [Single Table Extended](Home.md#-features)
+- [Writing](Writing.md)
+- [Reading](Writing.md)
+- [Fallback](Fallback.md)
+- [Eager loading]()
+- [Querying]()
