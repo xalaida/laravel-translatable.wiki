@@ -1,6 +1,6 @@
 Add the `HasTranslations` trait of the strategy you want to use to your model that you want to make translatable.
 
-For example, let's use the [Extra Table Extended](#extra-table-extended-strategy) strategy:
+For example, let's use the [Extra Table Extended](Extra-Table-Extended-Strategy.md) strategy:
 
 ```php
 <?php
