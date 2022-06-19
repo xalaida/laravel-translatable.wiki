@@ -1,9 +1,10 @@
 ## 🔨 To Do
 
+- [x] full 100% test coverage
+- [ ] ci testing for different laravel versions
 - [ ] add page for querying translatable models (eager loading, disable eager loading, scopes, etc)
 - [ ] add page for model binding using extra table strategy
-- [ ] full 100% test coverage
-- [ ] ci testing for different laravel versions
+- [ ] add info how to use reverse translations from extra table (probably need to define separate custom model for that with no casts, just only with relation)
 - [ ] add table builder console command for extra table strategy
 - [ ] add possibility to define fallback locales array (localesForEagerLoading should call same array) that uses current and fallback by default and allows to use multiple locales to fallback ['uk', 'en']
 - [ ] add possibility to define fallback behaviour that allows to fallback nullable values (not only missing values that throws an error) (consider making it as default) (probably use only for extra table strategy)
