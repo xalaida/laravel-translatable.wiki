@@ -9,8 +9,6 @@ The package allows adding translations to your Eloquent models.
 - Fallback translations.
 - 4 different strategies for storing translations.
 
-[//]: # (TODO: add page about route model binding with extra table example)
-
 ## 📺 Quick Demo
 
 ```php

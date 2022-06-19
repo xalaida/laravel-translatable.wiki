@@ -10,6 +10,7 @@
 - [ ] add tests for reverse relation for extra table strategy
 - [ ] simplify tests for different strategies (just make sure that strategy correctly sets and gets raw attributes and delegates it to translator)
 - [ ] add possibility to delete/unset translations
+- [ ] add plugin to translate models using third-party API translation services 
 - [ ] cover `Translations` class with tests
 - [ ] add possibility to eager load single model with translations for all locales (useful for alternate route generation).
 - [ ] add plugin for auto-translation (for example using google translator API).
