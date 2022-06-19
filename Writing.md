@@ -10,8 +10,6 @@ This method simply sets the translation of the attribute to the current locale o
 
 To save the values of translatable attributes in the database, you need to call the `save` method as you would with a normal model.
 
-[//]: # (add info about laravel default `update`, `create` method and others work as normal)
-
 ```php
 app()->setLocale('uk');
 
@@ -19,6 +17,8 @@ $book = new Book();
 $book->title = "П'ятдесят верстов";
 $book->save();
 ```
+
+Also, other Eloquent methods like `create` or `update` work with translatable attributes as usual.
 
 > All casts, mutators, and accessors will be applied automatically, so no additional action is required.
 
