@@ -6,7 +6,7 @@
   - [Single Table](Home.md#-features)
   - [Single Table Extended](Home.md#-features)
 - [Writing](Writing.md)
-- [Reading](Writing.md)
+- [Reading](Reading.md)
 - [Fallback](Fallback.md)
 - [Eager loading]()
 - [Querying]()
