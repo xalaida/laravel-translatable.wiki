@@ -5,6 +5,8 @@ The package provides 4 different strategies that determine how translations will
 - [Single Table](https://github.com/nevadskiy/laravel-translatable/wiki/Single-Table)
 - [Single Table Extended](https://github.com/nevadskiy/laravel-translatable/wiki/Single-Table-Extended)
 
+> Different models may use different strategies, but it is better to stick to one.
+
 ## Extended strategies
 
 The word **extended** in the strategy name indicates that this strategy can be easily added to **existing** models to **extend** them with translation functionality without having to change the structure of their database table.

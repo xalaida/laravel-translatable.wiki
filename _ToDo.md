@@ -3,6 +3,7 @@
 - [x] full 100% test coverage
 - [x] ci testing for different laravel versions
 - [ ] add page for querying translatable models (eager loading, disable eager loading, scopes, etc)
+- [ ] add info about custom translation model that it should not contain casts or accessors in custom model, but only in original table even it does not contain those fields (not extended values).   
 - [ ] add page for model binding using extra table strategy
 - [ ] add info how to use reverse translations from extra table (probably need to define separate custom model for that with no casts, just only with relation)
 - [ ] add table builder console command for extra table strategy
