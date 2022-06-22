@@ -1,0 +1,70 @@
+The following picture shows the database schema of this strategy.
+Columns that contain actual translations are highlighted in blue.
+
+![Database structure](./img/extra-table-extended-strategy-example.png)
+
+## Usage
+
+Let's make, for example, a translatable `Book` model that has 2 translatable attributes: `title` and `description`.
+
+The model class may look like this:
+
+```php
+<?php
+
+namespace App;
+
+use Illuminate\Database\Eloquent\Model;
+use Nevadskiy\Translatable\Strategies\ExtraTableExtended\HasTranslations;
+
+class Book extends Model
+{
+    use HasTranslations; 
+
+    protected $translatable = [
+        'title', 
+        'description',
+    ];
+}
+```
+
+And we need 2 tables: `books` and `book_translations`, let's create them:
+
+```php
+php artisan make:migration create_books_table
+php artisan make:migration create_book_translations_table
+```
+
+> The translatable fields `title` and `description` must be present in both tables: `books` and `book_translations`.
+
+The simplest `books` table migration might look like this:
+
+```php
+Schema::create('books', function (Blueprint $table) {
+    $table->id();
+    $table->string('title');
+    $table->text('description');
+    $table->timestamps();
+});
+```
+
+And the `book_translations` table might look like this:
+
+```php
+Schema::create('book_translations', function (Blueprint $table) {
+    $table->id();
+    $table->foreignId('book_id')->references('id')->on('books');
+    $table->string('locale', 2);
+    $table->string('title');
+    $table->text('description');
+    $table->timestamps();
+
+    $table->unique(['book_id', 'locale']);
+});
+```
+
+That's all. The model is now ready to work with translations.
+
+## Configuration
+
+All configuration options work similarly to the [ExtraTable](https://github.com/nevadskiy/laravel-translatable/wiki/Extra-Table) strategy.

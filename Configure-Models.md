@@ -1,6 +1,6 @@
 Add the `HasTranslations` trait of the strategy you want to use to your model that you want to make translatable.
 
-For example, let's use the [Extra Table Extended](Extra-Table-Extended-Strategy.md) strategy:
+For example, let's use the [Extra Table Extended](https://github.com/nevadskiy/laravel-translatable/wiki/Extra-Table-Extended) strategy:
 
 ```php
 <?php
