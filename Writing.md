@@ -6,7 +6,7 @@ app()->setLocale('uk');
 $book->title = "П'ятдесят верстов";
 ```
 
-This method simply sets the translation of the attribute to the current locale of the application, but does not save it to the database.
+This method simply sets the translation of the attribute in the current application locale, but does not save it to the database yet.
 
 To save the values of translatable attributes in the database, you need to call the `save` method as you would with a normal model.
 
