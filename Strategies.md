@@ -11,7 +11,7 @@ The package provides 4 different strategies that determine how translations will
 
 The word **extended** in the strategy name indicates that this strategy can be easily added to **existing** models to **extend** them with translation functionality without having to change the structure of their database table.
 
-Translatable attributes must be present in both the original table and the separate table for translations.
+Translatable fields must be present in both the original entity table and the separate table for translations.
 
 The values of translatable attributes in the original table are always considered translations for the fallback locale.
 
