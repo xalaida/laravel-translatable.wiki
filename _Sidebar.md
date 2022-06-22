@@ -8,5 +8,6 @@
 - [[Writing]]
 - [[Reading]]
 - [[Fallback]]
-- [[Eager loading]]
-- [[Querying]]
+
+[//]: # (- [[Eager loading]])
+[//]: # (- [[Querying]])
