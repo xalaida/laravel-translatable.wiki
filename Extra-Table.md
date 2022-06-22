@@ -1,4 +1,7 @@
----image that shows database structure---
+The following picture shows the database schema of this strategy.
+Columns that contain actual translations are highlighted in blue.
+
+![Database structure](./img/extra-table-strategy-example.png)
 
 ##### Usage
 
