@@ -1,12 +1,12 @@
-- [Installation](Installation.md)
-- [Making models translatable](Making-Models-Translatable.md)
-- [Strategies](Strategies.md)
-  - [Extra Table](Home.md#-features)
-  - [Extra Table Extended](Home.md#-features)
-  - [Single Table](Home.md#-features)
-  - [Single Table Extended](Home.md#-features)
-- [Writing](Writing.md)
-- [Reading](Reading.md)
-- [Fallback](Fallback.md)
-- [Eager loading]()
-- [Querying]()
+- [[Installation]]
+- [[Making models translatable]]
+- [[Strategies]]
+  - [[Extra Table]]
+  - [[Extra Table Extended]]
+  - [[Single Table]]
+  - [[Single Table Extended]]
+- [[Writing]]
+- [[Reading]]
+- [[Fallback]]
+- [[Eager loading]]
+- [[Querying]]
