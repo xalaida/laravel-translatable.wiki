@@ -1,5 +1,5 @@
 - [[Installation]]
-- [[Making models translatable]]
+- [[Configure models]]
 - [[Strategies]]
   - [[Extra Table]]
   - [[Extra Table Extended]]
