@@ -42,7 +42,7 @@ class Book extends Model
 {
     use HasTranslations; 
 
-    public function configureTranslator(Translator $translator): void
+    protected function configureTranslator(Translator $translator): void
     {
         $translator->fallbackLocale('uk');
     }
@@ -71,7 +71,7 @@ class Book extends Model
 {
     use HasTranslations; 
 
-    public function configureTranslator(Translator $translator): void
+    protected function configureTranslator(Translator $translator): void
     {
         $translator->disableFallback();
     }
