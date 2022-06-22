@@ -1,9 +1,9 @@
 The package provides 4 different strategies that determine how translations will be stored in the database:
 
-- [Extra Table](Extra-Table-Strategy.md)
+- [Extra Table](Extra-Table.md)
 - [Extra Table Extended](Extra-Table-Extended-Strategy.md)
-- [Single Table](Single-Table-Strategy.md)
-- [Single Table Extended](Single-Table-Extended-Strategy.md)
+- [Single Table](Single-Table.md)
+- [Single Table Extended](Single-Table-Extended.md)
 
 ## Extended strategies
 
