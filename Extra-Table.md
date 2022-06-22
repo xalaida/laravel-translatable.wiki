@@ -46,7 +46,7 @@ And the `book_translations` table should contain the `title` and `description` f
 ```php
 Schema::create('book_translations', function (Blueprint $table) {
     $table->id();
-    $table->foreignId('book_id')->references('id')->on('books')->cascadeOnDelete();
+    $table->foreignId('book_id')->references('id')->on('books');
     $table->string('locale', 2);
     $table->string('title');
     $table->text('description');
