@@ -1,7 +1,7 @@
 ## 🔨 To Do
 
 - [x] full 100% test coverage
-- [ ] ci testing for different laravel versions
+- [x] ci testing for different laravel versions
 - [ ] add page for querying translatable models (eager loading, disable eager loading, scopes, etc)
 - [ ] add page for model binding using extra table strategy
 - [ ] add info how to use reverse translations from extra table (probably need to define separate custom model for that with no casts, just only with relation)
