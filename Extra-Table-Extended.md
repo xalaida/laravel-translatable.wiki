@@ -67,4 +67,4 @@ That's all. The model is now ready to work with translations.
 
 ## Configuration
 
-All configuration options work similarly to the [ExtraTable](https://github.com/nevadskiy/laravel-translatable/wiki/Extra-Table) strategy.
+All configuration options work similarly to the [ExtraTable](https://github.com/nevadskiy/laravel-translatable/wiki/Extra-Table#configuration) strategy.

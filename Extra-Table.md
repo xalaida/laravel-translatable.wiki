@@ -3,7 +3,7 @@ Columns that contain actual translations are highlighted in blue.
 
 ![Database structure](./img/extra-table-strategy-example.png)
 
-##### Usage
+## Usage
 
 Let's make, for example, a translatable `Book` model that has 2 translatable attributes: `title` and `description`.
 
@@ -61,7 +61,9 @@ Schema::create('book_translations', function (Blueprint $table) {
 
 That's all. The model is now ready to work with translations.
 
-##### Custom foreign key
+## Configuration
+
+### Custom foreign key
 
 By default, the foreign key is determined automatically by the model name.
 For example, if the model is named "Book", the strategy expects the foreign key to be "book_id".
@@ -88,7 +90,7 @@ class Book extends Model
 }
 ```
 
-##### Custom table name
+### Custom table name
 
 The name of the table for translations is also determined from the model name. 
 For the `Book` model, the strategy expects the name `book_translations` for the table for translations.
@@ -115,7 +117,7 @@ class Book extends Model
 }
 ```
 
-##### Custom model
+### Custom model
 
 By default, you do not need to create a separate model to work with the translation table.
 The strategy uses one `Translation` model internally and dynamically sets the name of the table into it.
