@@ -4,9 +4,34 @@ See an example of the database structure:
 
 ![Database structure](./img/single-table-strategy-example.png)
 
+The `translations` table uses a polymorphic relationship and the name of the attribute being translated.
+
 ## Usage
 
+Let's make, for example, a translatable `Book` model that has 2 translatable attributes: `title` and `description`.
+
 Add the `Nevadskiy\Translatable\Strategies\SingleTable\HasTranslations` trait to your model and specify `translatable` attributes.
+
+The model class may look like this:
+
+```php
+<?php
+
+namespace App;
+
+use Illuminate\Database\Eloquent\Model;
+use Nevadskiy\Translatable\Strategies\SingleTable\HasTranslations;
+
+class Book extends Model
+{
+    use HasTranslations; 
+
+    protected $translatable = [
+        'title', 
+        'description',
+    ];
+}
+```
 
 Publish the strategy migration using the command:
 
@@ -20,28 +45,18 @@ Execute the `migrate` command:
 php artisan migrate
 ```
 
-##### Eager loading
+## Configuration
 
-...
+### Custom translation model
 
-##### Lazy loading
+You can specify a custom `Translation` model globally in the `App\Providers\AppServiceProvider` class:
 
-...
+```php
+use Nevadskiy\Translatable\Strategies\SingleTable\SingleTableStrategy;
+use App\Translation;
 
-##### Custom fallback locale
-
-...
-
-##### Custom translation model
-
-...
-
----add example with uuid---
-
-##### Raw translations
-
-...
-
-##### Route model binding
-
-...
+public function boot()
+{
+    SingleTableStrategy::useModel(Translation::class);
+}
+```

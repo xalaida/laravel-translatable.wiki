@@ -117,7 +117,7 @@ class Book extends Model
 }
 ```
 
-### Custom model
+### Custom translation model
 
 By default, you do not need to create a separate model to work with the translation table.
 The strategy uses one `Translation` model internally and dynamically sets the name of the table into it.
