@@ -12,7 +12,7 @@ You can use your behavior to fallback missing translations using the [getOr](./R
 
 ## Custom fallback locale
 
-By default, the compiler defines a fallback locale as a global fallback locale from the application. 
+By default, the translator gets a fallback locale from the `app.fallback_locale` configuration. 
 You can change this rule by giving the translator your own function to determine the fallback locale in the `boot` method of your `AppServiceProvider`:
 
 ```php
