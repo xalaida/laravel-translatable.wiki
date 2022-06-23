@@ -66,7 +66,7 @@ That's all. The model is now ready to work with translations.
 ### Custom foreign key
 
 By default, the foreign key is determined automatically by the model name.
-For example, if the model is named "Book", the strategy expects the foreign key to be "book_id".
+For example, if the model is named `Book`, the strategy expects the foreign key to be `book_id`.
 
 If you want to use another foreign key, you can do so by overriding the `getEntityTranslationForeignKey` method in the model as follows:
 
