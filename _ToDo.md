@@ -21,48 +21,6 @@
 - [ ] add json translations strategy (similar to spatie-translations)
 - [ ] refactor eager loading scope to use array of locales syntax extracted to relation strategy (that allow to fallback not to only 2 locales but more, in future can support country specific locales)
 
-## 📄 Documentation
-
-##### Querying translations
-
-You can execute queries on translatable models by translatable attributes.
-
-```php
-$books = Book::whereTranslatable('title', 'Книга о жирафах')->get();
-```
-
-> It will also work with values in default locale.
-
-If you want to query rows only by a specific locale, you should pass it by yourself.
-
-$books = Book::whereTranslatable('title', 'Книга о жирафах', 'uk')->get();
-
-Otherwise, the query builder will return matched rows within all available locales.
-
-Also, you can use different operators for querying translations.
-
-```php
-$books = Book::whereTranslatable('title', 'Book about%', null, 'LIKE')->get();
-// or
-$books = Book::whereTranslatable('title', 'Книги о%', 'uk', 'LIKE')->get();
-```
-
-##### Ordering translations
-
-Ordering models by a translatable attribute in the current locale.
-
-```php
-$books = Book::orderByTranslatable('title')->get();
-```
-
-Ordering models by a translatable attribute in the specific locale.
-
-```php
-$books = Book::orderByTranslatable('title', 'desc', 'de')->get();
-```
-
-For more complex queries - feel free to use [Laravel relation queries](https://laravel.com/docs/7.x/eloquent-relationships#querying-relationship-existence).
-
 ##### Route model binding
 
 Translatable model can be easily resolved using **Route Model Binding** feature.

@@ -8,6 +8,7 @@
 - [[Writing Translations]]
 - [[Reading Translations]]
 - [[Fallback Translations]]
+- [[Querying Translations]]
 
 [//]: # (- [[Eager loading]])
 [//]: # (- [[Querying]])
