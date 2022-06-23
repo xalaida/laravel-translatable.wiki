@@ -1,13 +1,13 @@
 - [[Installation]]
-- [[Configure models]]
+- [[Configure Models]]
 - [[Strategies]]
   - [[Extra Table]]
   - [[Extra Table Extended]]
   - [[Single Table]]
   - [[Single Table Extended]]
-- [[Writing]]
-- [[Reading]]
-- [[Fallback]]
+- [[Writing Translations]]
+- [[Reading Translations]]
+- [[Fallback Translations]]
 
 [//]: # (- [[Eager loading]])
 [//]: # (- [[Querying]])

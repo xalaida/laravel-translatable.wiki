@@ -7,7 +7,7 @@ echo $book->title;
 ```
 
 If the translation exists for the model, it will be successfully retrieved in the current application locale.
-Otherwise, the [fallback](./Fallback.md) translation will be used.
+Otherwise, the [fallback](./FallbackTranslations.md) translation will be used.
 
 ## Translator instance
 

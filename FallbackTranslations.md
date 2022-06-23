@@ -8,7 +8,7 @@ Also, the `Nevadskiy\Translatable\Events\TranslationMissing` event will be trigg
 
 ## Custom fallback behaviour
 
-You can use your behavior to fallback missing translations using the [getOr](./Reading.md#getor) method.
+You can use your behavior to fallback missing translations using the [getOr](./Reading-Translations.md#getor) method.
 
 ## Custom fallback locale
 
