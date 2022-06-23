@@ -1,10 +1,11 @@
-With this strategy all translatable attributes for all models are stored in the single `translations` table.
+With this strategy, the translatable model table does not physically contain fields for translatable attributes. 
+They are stored separately in the single global `translations` table, but the model can work with them as it would with regular model attributes.
 
 See an example of the database structure:
 
 ![Database structure](./img/single-table-strategy-example.png)
 
-The `translations` table uses a polymorphic relationship and the name of the attribute being translated.
+The `translations` table uses a polymorphic relationship and also stores the name of the attribute being translated.
 
 ## Usage
 

@@ -1,5 +1,5 @@
 This strategy works in a similar way to [Single Table](https://github.com/nevadskiy/laravel-translatable/wiki/Single-Table), but with a slight difference.
-Translations to the fallback locale are stored in the original entity table, and all other translations are stored in the single global `translations` table.
+Translations to the fallback locale are stored in the original entity table, but translations to any other locale are stored separately in the single global `translations` table.
 
 The following picture shows the database schema of this strategy.
 Columns that contain actual translations are highlighted in blue.

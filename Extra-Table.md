@@ -1,3 +1,7 @@
+With this strategy, the translatable model table does not physically contain fields for translatable attributes. 
+They are stored separately in a special table for translations.
+However, the model can work with them as it would with regular model attributes.
+
 The following picture shows the database schema of this strategy.
 Columns that contain actual translations are highlighted in blue.
 
