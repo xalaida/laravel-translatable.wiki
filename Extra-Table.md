@@ -148,6 +148,8 @@ class Book extends Model
 }
 ```
 
+> Note that all casts, accessors, mutators and everything related to translatable attributes must only be declared once in the original entity model, not in the translation model.
+
 Or specify a custom model globally in the `App\Providers\AppServiceProvider` class:
 
 ```php

@@ -2,22 +2,19 @@
 
 - [x] full 100% test coverage
 - [x] ci testing for different laravel versions
+- [x] cover `Translations` class with tests
+- [x] add info about custom translation model that it should not contain casts or accessors in custom model, but only in original table even it does not contain those fields (not extended values).   
 - [ ] add possibility to force model creation to fallback locale when custom locale is currently enabled for extended strategies. 
 - [ ] add page for querying translatable models (eager loading, disable eager loading, scopes, etc)
-- [ ] add info about custom translation model that it should not contain casts or accessors in custom model, but only in original table even it does not contain those fields (not extended values).   
 - [ ] add page for model binding using extra table strategy
-- [ ] add info how to use reverse translations from extra table (probably need to define separate custom model for that with no casts, just only with relation)
 - [ ] add table builder console command for extra table strategy
 - [ ] add possibility to define fallback locales array (localesForEagerLoading should call same array) that uses current and fallback by default and allows to use multiple locales to fallback ['uk', 'en']
 - [ ] add possibility to define fallback behaviour that allows to fallback nullable values (not only missing values that throws an error) (consider making it as default) (probably use only for extra table strategy)
-- [ ] add tests for reverse relation for extra table strategy
 - [ ] simplify tests for different strategies (just make sure that strategy correctly sets and gets raw attributes and delegates it to translator)
 - [ ] add possibility to delete/unset translations
 - [ ] add plugin to translate models using third-party API translation services 
-- [ ] cover `Translations` class with tests
 - [ ] add possibility to eager load single model with translations for all locales (useful for alternate route generation).
 - [ ] add plugin for auto-translation (for example using google translator API).
-- [ ] add links to other plugins (nova, google translator api, etc.)
 - [ ] `replicate` method should replicate model with all translations.
 - [ ] command to show missing translations
 - [ ] add doc to show how to add custom strategy or extend existing
@@ -120,65 +117,10 @@ public function show(Book $post)
 }
 ```
 
-
-
-## 
-## 
-## 
-## 
-## 
-## 
-## 
-
 ##### Eager loading
 
 ...
 
 ##### Lazy loading
 
-...
-
-##### Custom fallback locale
-
-...
-
-##### Custom translation model
-
-...
-
 ---add example with uuid---
-
-##### Raw translations
-
-...
-
-##### Route model binding
-
-...
-
-##### Restrictions
-
-Note that you cannot create a translatable model by setting translations only for custom locale (without translations in fallback locale) because the model requires the fallback translations to be stored in the original entity table.
-
-To avoid that you can mark translatable fields as nullable in the database migration or force a model creation in fallback locale and add translations to other locales after that.
-
-#### Extra table extended strategy
-
----image that shows database structure---
-
-...
-
-...
-...
-...
-
-### Fallback translations
-
-...
-
-### Fallback translations
-
-...
-
-### Storing translations
-
