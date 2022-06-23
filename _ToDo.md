@@ -2,6 +2,7 @@
 
 - [x] full 100% test coverage
 - [x] ci testing for different laravel versions
+- [ ] add possibility to force model creation to fallback locale when custom locale is currently enabled for extended strategies. 
 - [ ] add page for querying translatable models (eager loading, disable eager loading, scopes, etc)
 - [ ] add info about custom translation model that it should not contain casts or accessors in custom model, but only in original table even it does not contain those fields (not extended values).   
 - [ ] add page for model binding using extra table strategy
@@ -118,3 +119,66 @@ public function show(Book $post)
     // Book model is resolved by translated slug using the current locale.
 }
 ```
+
+
+
+## 
+## 
+## 
+## 
+## 
+## 
+## 
+
+##### Eager loading
+
+...
+
+##### Lazy loading
+
+...
+
+##### Custom fallback locale
+
+...
+
+##### Custom translation model
+
+...
+
+---add example with uuid---
+
+##### Raw translations
+
+...
+
+##### Route model binding
+
+...
+
+##### Restrictions
+
+Note that you cannot create a translatable model by setting translations only for custom locale (without translations in fallback locale) because the model requires the fallback translations to be stored in the original entity table.
+
+To avoid that you can mark translatable fields as nullable in the database migration or force a model creation in fallback locale and add translations to other locales after that.
+
+#### Extra table extended strategy
+
+---image that shows database structure---
+
+...
+
+...
+...
+...
+
+### Fallback translations
+
+...
+
+### Fallback translations
+
+...
+
+### Storing translations
+
