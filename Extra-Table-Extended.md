@@ -1,6 +1,5 @@
 This strategy works in a similar way to [Extra Table](https://github.com/nevadskiy/laravel-translatable/wiki/Extra-Table), but with a slight difference.
 Translatable fields must be present in both the original entity table and the separate table for translations.
-
 The values of translatable attributes in the original table are always considered translations for the fallback locale.
 
 The following picture shows the database schema of this strategy.

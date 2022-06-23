@@ -1,6 +1,8 @@
-With this strategy fallback translations are stored in the original model's table as usual.
+This strategy works in a similar way to [Single Table](https://github.com/nevadskiy/laravel-translatable/wiki/Single-Table), but with a slight difference.
+Translations to the fallback locale are stored in the original entity table, and all other translations are stored in the single global `translations` table.
 
-Translations of custom (non-fallback) locales are stored in the single global `translations` table that holds translation for every model that uses [Single Table](#single-table-strategy) strategy.
+The following picture shows the database schema of this strategy.
+Columns that contain actual translations are highlighted in blue.
 
 ![Database structure](./img/single-table-extended-strategy-example.png)
 
