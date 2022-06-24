@@ -3,8 +3,10 @@
 - [x] full 100% test coverage
 - [x] ci testing for different laravel versions
 - [x] cover `Translations` class with tests
-- [x] add info about custom translation model that it should not contain casts or accessors in custom model, but only in original table even it does not contain those fields (not extended values).   
-- [ ] add possibility to force model creation to fallback locale when custom locale is currently enabled for extended strategies. 
+- [x] add info about custom translation model that it should not contain casts or accessors in custom model, but only in original table even it does not contain those fields (not extended values)   
+- [ ] add scope `hasTranslatable('title', 'uk')`, `hasTranslatable('title', ['uk', 'en'])`
+- [ ] add scope `doesntHaveTranslatable('title', 'uk')`, `doesntHaveTranslatable('title', ['uk', 'en'])`
+- [ ] add possibility to force model creation to fallback locale when custom locale is currently enabled for extended strategies 
 - [ ] add page for querying translatable models (eager loading, disable eager loading, scopes, etc)
 - [ ] add page for model binding using extra table strategy
 - [ ] add table builder console command for extra table strategy
@@ -12,6 +14,7 @@
 - [ ] add possibility to define fallback behaviour that allows to fallback nullable values (not only missing values that throws an error) (consider making it as default) (probably use only for extra table strategy)
 - [ ] simplify tests for different strategies (just make sure that strategy correctly sets and gets raw attributes and delegates it to translator)
 - [ ] add possibility to delete/unset translations
+- [ ] add possibility to use route model binding model to eager load all locales (or given list of locales) similarly to `Route::get()->withTrashed()`
 - [ ] add plugin to translate models using third-party API translation services 
 - [ ] add possibility to eager load single model with translations for all locales (useful for alternate route generation).
 - [ ] add plugin for auto-translation (for example using google translator API).
@@ -20,60 +23,6 @@
 - [ ] add doc to show how to add custom strategy or extend existing
 - [ ] add json translations strategy (similar to spatie-translations)
 - [ ] refactor eager loading scope to use array of locales syntax extracted to relation strategy (that allow to fallback not to only 2 locales but more, in future can support country specific locales)
-
-##### Route model binding
-
-Translatable model can be easily resolved using **Route Model Binding** feature.
-
-All you need to do to let Laravel resolve models by a translatable attribute is to set the needed locale that you want to be used for querying models **before** a request will reach `Illuminate\Routing\Middleware\SubstituteBindings::class` middleware.
-
-The simplest solution is to create a new middleware, for example `SetLocaleMiddleware`, attach it to the route where you want to resolve translatable models, and register the middleware in the `$middlewarePriority` array of the `app/Http/Kernel.php` file above the `\Illuminate\Routing\Middleware\SubstituteBindings::class` class.
-
-
-It may look like this:
-
-```php
-// app/Http/Middleware/SetLocaleMiddleware.php
-public function handle($request, Closure $next)
-{
-    // Setting the current locale from cookie
-    app()->setLocale($request->cookie('locale'));
-}
-```
-
-```php
-// app/Http/Kernel.php
-protected $middlewareGroups = [
-    'web' => [
-        // ...
-        \App\Http\Middleware\SetLocaleMiddleware::class, // <--- your middleware
-        \Illuminate\Routing\Middleware\SubstituteBindings::class, // <--- bindings middleware
-        // ...
-    ],
-];
-
-protected $middlewarePriority = [
-    // ...
-    \App\Http\Middleware\SetLocaleMiddleware::class, // <--- your middleware above
-    \Illuminate\Routing\Middleware\SubstituteBindings::class, // <--- bindings middleware below
-    // ...
-];
-```
-
-More about sorting middleware [here](https://laravel.com/docs/8.x/middleware#sorting-middleware).
-
-```php
-// routes/web.php
-Route::get('posts/{post:slug}', 'BooksController@show');
-```
-
-```php
-// app/Http/Controllers/BookController.php
-public function show(Book $post)
-{
-    // Book model is resolved by translated slug using the current locale.
-}
-```
 
 ##### Eager loading
 
