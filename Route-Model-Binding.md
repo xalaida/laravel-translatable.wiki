@@ -4,19 +4,24 @@ For example, let's set up the `Book` model to work with [Route Model Binding](ht
 
 The [Extra Table](https://github.com/nevadskiy/laravel-translatable/wiki/Extra-Table) strategy is best for this case.
 
+[//]: # (TODO: add migration example with unique slug field)
+[//]: # (TODO: add model example)
+[//]: # (TODO: add routes example)
+[//]: # (TODO: add controller example)
+
 #
 #
 #
 
 ```php
 // routes/web.php
-Route::get('posts/{post:slug}', 'BookController@show');
+Route::get('books/{book:slug}', 'BookController@show');
 ```
 
 ```php
 // app/Http/Controllers/BookController.php
 public function show(Book $book)
 {
-    // Book model is resolved by translated slug using the current locale.
+    //
 }
 ```
