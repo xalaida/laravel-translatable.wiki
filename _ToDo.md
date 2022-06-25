@@ -1,11 +1,10 @@
 ## 🔨 To Do
 
-- [x] full 100% test coverage
-- [x] ci testing for different laravel versions
-- [x] cover `Translations` class with tests
-- [x] add info about custom translation model that it should not contain casts or accessors in custom model, but only in original table even it does not contain those fields (not extended values)   
+- [ ] add info about custom translation model that it should not contain casts or accessors in custom model, but only in original table even it does not contain those fields (not extended values).    
 - [ ] add scope `hasTranslatable('title', 'uk')`, `hasTranslatable('title', ['uk', 'en'])`
 - [ ] add scope `doesntHaveTranslatable('title', 'uk')`, `doesntHaveTranslatable('title', ['uk', 'en'])`
+- [ ] add demo page with full usage
+- [ ] add possibility to switch locale during model binding or scope route model binding by currently set locale. need to test with advanced usage.
 - [ ] add possibility to force model creation to fallback locale when custom locale is currently enabled for extended strategies 
 - [ ] add page for querying translatable models (eager loading, disable eager loading, scopes, etc)
 - [ ] add page for model binding using extra table strategy

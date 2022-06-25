@@ -7,7 +7,7 @@ See an example of the database structure:
 
 The `translations` table uses a polymorphic relationship and also stores the name of the attribute being translated.
 
-## Usage
+## Set up
 
 Let's make, for example, a translatable `Book` model that has 2 translatable attributes: `title` and `description`.
 

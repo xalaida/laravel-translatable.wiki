@@ -7,7 +7,7 @@ Columns that contain actual translations are highlighted in blue.
 
 ![Database structure](./img/extra-table-strategy-example.png)
 
-## Usage
+## Set up
 
 Let's make, for example, a translatable `Book` model that has 2 translatable attributes: `title` and `description`.
 
