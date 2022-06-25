@@ -150,7 +150,9 @@ class Book extends Model
 
 > Note that all casts, accessors, mutators and everything related to translatable attributes must only be declared once in the original entity model, not in the translation model.
 
-Or specify a custom model globally in the `App\Providers\AppServiceProvider` class:
+### Custom global translation model
+
+You can also specify one global model for the extra table strategy globally in the `App\Providers\AppServiceProvider` class:
 
 ```php
 use Nevadskiy\Translatable\Strategies\ExtraTable\ExtraTableStrategy;
@@ -161,3 +163,5 @@ public function boot()
     ExtraTableStrategy::useModel(Translation::class);
 }
 ```
+
+> For this model, you do not need to specify a concrete table name, because the strategy will dynamically substitute its table name for each translated model on the fly.

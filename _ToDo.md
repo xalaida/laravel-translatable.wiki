@@ -1,6 +1,5 @@
 ## 🔨 To Do
 
-- [ ] add info about custom translation model that it should not contain casts or accessors in custom model, but only in original table even it does not contain those fields (not extended values).    
 - [ ] add scope `hasTranslatable('title', 'uk')`, `hasTranslatable('title', ['uk', 'en'])`
 - [ ] add scope `doesntHaveTranslatable('title', 'uk')`, `doesntHaveTranslatable('title', ['uk', 'en'])`
 - [ ] add demo page with full usage
