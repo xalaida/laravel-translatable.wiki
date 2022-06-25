@@ -20,6 +20,7 @@
 - [ ] command to show missing translations
 - [ ] add doc to show how to add custom strategy or extend existing
 - [ ] add json translations strategy (similar to spatie-translations)
+- [ ] add a message saying that i would appreciate any help updating this document if you find any problems or typos.
 - [ ] refactor eager loading scope to use array of locales syntax extracted to relation strategy (that allow to fallback not to only 2 locales but more, in future can support country specific locales)
 
 ##### Eager loading
