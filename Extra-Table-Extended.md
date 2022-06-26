@@ -32,7 +32,7 @@ class Book extends Model
 }
 ```
 
-And we need 2 tables: `books` and `book_translations`, let's create them.
+And we need 2 tables: `books` and `book_translations`.
 
 The simplest `books` table migration might look like this:
 
@@ -47,7 +47,7 @@ Schema::create('books', function (Blueprint $table) {
 
 > The translatable fields `title` and `description` must be present in both tables: `books` and `book_translations`.
 
-And the `book_translations` table might look like this:
+The `book_translations` table might look like this:
 
 ```php
 Schema::create('book_translations', function (Blueprint $table) {

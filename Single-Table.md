@@ -34,7 +34,7 @@ class Book extends Model
 }
 ```
 
-The simplest `books` table migration might look like this.
+The simplest `books` table migration might look like this:
 
 ```php
 Schema::create('books', function (Blueprint $table) {
