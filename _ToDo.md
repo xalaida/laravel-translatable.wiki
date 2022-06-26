@@ -5,7 +5,7 @@
 - [ ] add demo page with full usage
 - [ ] compare translations at single doc page
 - [ ] consider adding `getRawOr`, `getRaw` methods
-- [ ] add possibility to switch locale during model binding or scope route model binding by currently set locale. need to test with advanced usage.
+- [ ] add possibility to switch locale during model binding or scope route model binding by currently set locale. need to test with advanced usage. (- add doc how to generate model with slug and seo alternate pages)
 - [ ] add possibility to force model creation to fallback locale when custom locale is currently enabled for extended strategies 
 - [ ] add page for querying translatable models (eager loading, disable eager loading, scopes, etc)
 - [ ] add page for model binding using extra table strategy
@@ -24,3 +24,30 @@
 - [ ] add json translations strategy (similar to spatie-translations)
 - [ ] add a message saying that i would appreciate any help updating this document if you find any problems or typos.
 - [ ] refactor eager loading scope to use array of locales syntax extracted to relation strategy (that allow to fallback not to only 2 locales but more, in future can support country specific locales)
+- [ ] add block to readme for coffee donate
+- [ ] add doc badge block about octane friendly indicator
+- [ ] check lumen usage (and add badge if it is ok)
+- [ ] add info about indexes for extra table strategy
+- [ ] doc about adding translations. Old translations always override with new. So you can use multiple times.
+- [ ] dow about `RelationTranslatorStrategy::disableLazyLoading()`
+- [ ] doc how to delete translations for specific locales: `$book->translations()->whereIn('locale', ['uk', 'pl'])->delete()`
+- [ ] add testing lower and stable dependencies: https://freek.dev/1546-using-github-actions-to-run-the-tests-of-laravel-projects-and-packages
+- [ ] add fulltext search support for translatable attributes
+- [ ] consider adding `unset` method to translator
+- - [ ] integrate with slugs, also add SEO alternate/og:graph tags generation example. cover case when some translations are missing... how the resolveRouteBinding will work in that case
+- [ ] integrate with scout and meilisearch driver
+- [ ] think about extended locale formats `['uk_UA', 'en_US']`
+- [ ] disable global fallback behaviour (static prop)
+- [ ] feature translation deleting for single locale (or locale list)
+- [ ] consider translation deleting for attribute (maybe its useless feature)
+- [ ] add possibility to disable eager loading per model (or disable globally)
+- [ ] command to show missing translations (ability to feed with third-party translator APIS)
+- [ ] integrate with slugs, also add SEO alternate/og:graph tags generation example. cover case when some translations are missing... how the resolveRouteBinding will work in that case
+- [ ] integrate with scout and meilisearch driver
+- [ ] think about extended locale formats `['uk_UA', 'en_US']`
+- [ ] disable global fallback behaviour (static prop)
+- [ ] feature translation deleting for single locale (or locale list)
+- [ ] consider translation deleting for attribute (maybe its useless feature)
+- [ ] add possibility to disable eager loading per model (or disable globally)
+- [ ] command to show missing translations (ability to feed with third-party translator APIS)
+
