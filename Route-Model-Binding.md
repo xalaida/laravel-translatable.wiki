@@ -4,12 +4,7 @@ For example, let's set up the `Book` model to work with [Route Model Binding](ht
 
 The [Extra Table](https://github.com/nevadskiy/laravel-translatable/wiki/Extra-Table) strategy is best for this case.
 
-First we need to define 2 tables: `books` and `book_translations`, create them running the commands:
-
-```php
-php artisan make:migration create_books_table
-php artisan make:migration create_book_translations_table
-```
+First we need to define 2 tables: `books` and `book_translations`.
 
 The simplest `books` table migration might look like this:
 
