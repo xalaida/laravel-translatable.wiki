@@ -31,12 +31,6 @@ class Book extends Model
 }
 ```
 
-And we need a `books` table, let's create it:
-
-```php
-php artisan make:migration create_books_table
-```
-
 The simplest `books` table migration might look like this:
 
 ```php

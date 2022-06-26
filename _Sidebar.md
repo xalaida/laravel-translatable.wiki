@@ -10,5 +10,3 @@
 - [[Fallback Translations]]
 - [[Querying Translations]]
 - [[Route Model Binding]]
-
-[//]: # (- [[Eager loading]])

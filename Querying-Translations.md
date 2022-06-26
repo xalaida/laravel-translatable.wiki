@@ -1,5 +1,9 @@
 To perform database queries using translatable attributes, each strategy provides a set of query scopes.
 
+## Eager loading
+
+
+
 ## `whereTranslatable`
 
 You can execute `where` queries on translatable models using the `whereTranslatable` scope:

@@ -34,7 +34,18 @@ class Book extends Model
 }
 ```
 
-Publish the strategy migration using the command:
+The simplest `books` table migration might look like this.
+
+```php
+Schema::create('books', function (Blueprint $table) {
+    $table->id();
+    $table->timestamps();
+});
+```
+
+> Note that there are no translatable fields in the table.
+
+They will be placed in the single `translations` table, so you need to add it to the project:
 
 ```bash
 php artisan vendor:publish --tag=translations-migration
