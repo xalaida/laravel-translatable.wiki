@@ -4,6 +4,7 @@
 - [ ] add scope `doesntHaveTranslatable('title', 'uk')`, `doesntHaveTranslatable('title', ['uk', 'en'])`
 - [ ] add demo page with full usage
 - [ ] compare translations at single doc page
+- [ ] consider adding `getRawOr`, `getRaw` methods
 - [ ] add possibility to switch locale during model binding or scope route model binding by currently set locale. need to test with advanced usage.
 - [ ] add possibility to force model creation to fallback locale when custom locale is currently enabled for extended strategies 
 - [ ] add page for querying translatable models (eager loading, disable eager loading, scopes, etc)
